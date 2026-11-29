@@ -1,8 +1,15 @@
 {
-  "updated": "2026-11-29T05:52:31Z",
+  "updated": "2026-11-29T15:10:02Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
+    {
+      "name": "groovylord",
+      "tag": "#PR8YJJLLG",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": false
+    },
     {
       "name": "Aeon^Flux",
       "tag": "#PJJJGYU",
@@ -13,13 +20,6 @@
     {
       "name": "jm.s561",
       "tag": "#UVYU90GGJ",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "groovylord",
-      "tag": "#PR8YJJLLG",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -116,17 +116,17 @@
       "isNew": false
     },
     {
-      "name": "michael",
-      "tag": "#UPYYQVCP0",
-      "trophies1": 200,
-      "trophies2": 1000,
-      "isNew": false
-    },
-    {
       "name": "X-THE BARBER",
       "tag": "#PLJYYV0R0",
       "trophies1": 0,
       "trophies2": 0,
+      "isNew": false
+    },
+    {
+      "name": "michael",
+      "tag": "#UPYYQVCP0",
+      "trophies1": 200,
+      "trophies2": 1000,
       "isNew": false
     },
     {
@@ -284,16 +284,16 @@
       "isNew": false
     },
     {
-      "name": "\ud0a4\ucf54",
-      "tag": "#UVQRLYV2V",
-      "trophies1": 0,
+      "name": "Ares",
+      "tag": "#20GJ0Y9RL9",
+      "trophies1": 350,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "Ares",
-      "tag": "#20GJ0Y9RL9",
-      "trophies1": 350,
+      "name": "\ud0a4\ucf54",
+      "tag": "#UVQRLYV2V",
+      "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
@@ -312,15 +312,15 @@
       "isNew": false
     },
     {
-      "name": "MrTortise54",
-      "tag": "#V2UP2UU9V",
+      "name": "sofimochi",
+      "tag": "#CRJJJU2QJ",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "sofimochi",
-      "tag": "#CRJJJU2QJ",
+      "name": "MrTortise54",
+      "tag": "#V2UP2UU9V",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
