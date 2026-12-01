@@ -1,25 +1,11 @@
 {
-  "updated": "2026-11-30T06:30:22Z",
+  "updated": "2026-12-01T01:11:55Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
     {
       "name": "TacoCat",
       "tag": "#UYV8Q8CL0",
-      "trophies1": 0,
-      "trophies2": 1100,
-      "isNew": false
-    },
-    {
-      "name": "Aeon^Flux",
-      "tag": "#PJJJGYU",
-      "trophies1": 1700,
-      "trophies2": 2650,
-      "isNew": false
-    },
-    {
-      "name": "Unofficial.Jayy",
-      "tag": "#U9VCY8LQR",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -32,8 +18,22 @@
       "isNew": false
     },
     {
+      "name": "Aeon^Flux",
+      "tag": "#PJJJGYU",
+      "trophies1": 2600,
+      "trophies2": 1700,
+      "isNew": false
+    },
+    {
       "name": "groovylord",
       "tag": "#PR8YJJLLG",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": false
+    },
+    {
+      "name": "Unofficial.Jayy",
+      "tag": "#U9VCY8LQR",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -48,7 +48,7 @@
     {
       "name": "<c9> crusaders",
       "tag": "#QVRCRP2JP",
-      "trophies1": 0,
+      "trophies1": 200,
       "trophies2": 0,
       "isNew": true
     },
@@ -76,8 +76,8 @@
     {
       "name": "Chuy ;]",
       "tag": "#LVLPGQ2LJ",
-      "trophies1": 1400,
-      "trophies2": 1100,
+      "trophies1": 900,
+      "trophies2": 1400,
       "isNew": false
     },
     {
@@ -92,20 +92,6 @@
       "tag": "#C0RLJJGG",
       "trophies1": 0,
       "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "X-THE BARBER",
-      "tag": "#PLJYYV0R0",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "Morlyn71",
-      "tag": "#899GU20YC",
-      "trophies1": 1800,
-      "trophies2": 2300,
       "isNew": false
     },
     {
@@ -125,8 +111,15 @@
     {
       "name": "michael",
       "tag": "#UPYYQVCP0",
-      "trophies1": 200,
-      "trophies2": 1000,
+      "trophies1": 0,
+      "trophies2": 200,
+      "isNew": false
+    },
+    {
+      "name": "Morlyn71",
+      "tag": "#899GU20YC",
+      "trophies1": 1400,
+      "trophies2": 1800,
       "isNew": false
     },
     {
@@ -153,8 +146,8 @@
     {
       "name": "MoyaMoya",
       "tag": "#20GQ9U9R0L",
-      "trophies1": 2200,
-      "trophies2": 2400,
+      "trophies1": 2600,
+      "trophies2": 2200,
       "isNew": false
     },
     {
@@ -189,7 +182,7 @@
       "name": "eThAn",
       "tag": "#P289LP08Q",
       "trophies1": 800,
-      "trophies2": 300,
+      "trophies2": 800,
       "isNew": false
     },
     {
@@ -266,7 +259,7 @@
       "name": "SnackPak",
       "tag": "#R9C08VRRU",
       "trophies1": 0,
-      "trophies2": 100,
+      "trophies2": 0,
       "isNew": false
     },
     {
@@ -286,8 +279,8 @@
     {
       "name": "Ares",
       "tag": "#20GJ0Y9RL9",
-      "trophies1": 350,
-      "trophies2": 0,
+      "trophies1": 450,
+      "trophies2": 350,
       "isNew": false
     },
     {
