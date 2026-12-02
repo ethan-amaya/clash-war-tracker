@@ -1,29 +1,8 @@
 {
-  "updated": "2026-12-01T01:11:55Z",
+  "updated": "2026-12-02T01:21:57Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
-    {
-      "name": "TacoCat",
-      "tag": "#UYV8Q8CL0",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "jm.s561",
-      "tag": "#UVYU90GGJ",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "Aeon^Flux",
-      "tag": "#PJJJGYU",
-      "trophies1": 2600,
-      "trophies2": 1700,
-      "isNew": false
-    },
     {
       "name": "groovylord",
       "tag": "#PR8YJJLLG",
@@ -39,8 +18,29 @@
       "isNew": false
     },
     {
+      "name": "TacoCat",
+      "tag": "#UYV8Q8CL0",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": false
+    },
+    {
+      "name": "Aeon^Flux",
+      "tag": "#PJJJGYU",
+      "trophies1": 2600,
+      "trophies2": 1700,
+      "isNew": false
+    },
+    {
       "name": "ssjpapi",
       "tag": "#PY0UL9VJJ",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": false
+    },
+    {
+      "name": "jm.s561",
+      "tag": "#UVYU90GGJ",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -102,6 +102,13 @@
       "isNew": false
     },
     {
+      "name": "Morlyn71",
+      "tag": "#899GU20YC",
+      "trophies1": 1400,
+      "trophies2": 1800,
+      "isNew": false
+    },
+    {
       "name": "SHlZDASAUCEGOD",
       "tag": "#PQ28CJPCG",
       "trophies1": 0,
@@ -116,22 +123,15 @@
       "isNew": false
     },
     {
-      "name": "Morlyn71",
-      "tag": "#899GU20YC",
-      "trophies1": 1400,
-      "trophies2": 1800,
-      "isNew": false
-    },
-    {
-      "name": "heywoah69",
-      "tag": "#RYY2VQ9YJ",
+      "name": "Reese81",
+      "tag": "#UUPVLLU",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "Reese81",
-      "tag": "#UUPVLLU",
+      "name": "heywoah69",
+      "tag": "#RYY2VQ9YJ",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -228,13 +228,6 @@
       "isNew": false
     },
     {
-      "name": "Jazzydonut42",
-      "tag": "#9J28VQQR",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
       "name": "UltimatePotato",
       "tag": "#VPP2922CJ",
       "trophies1": 0,
@@ -244,6 +237,13 @@
     {
       "name": "Lilboylee",
       "tag": "#YQCR2YVQU",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": false
+    },
+    {
+      "name": "Jazzydonut42",
+      "tag": "#9J28VQQR",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
