@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-02T01:21:57Z",
+  "updated": "2026-12-03T06:22:15Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
     {
-      "name": "groovylord",
-      "tag": "#PR8YJJLLG",
-      "trophies1": 0,
-      "trophies2": 0,
+      "name": "Aeon^Flux",
+      "tag": "#PJJJGYU",
+      "trophies1": 2600,
+      "trophies2": 1700,
       "isNew": false
     },
     {
@@ -18,17 +18,17 @@
       "isNew": false
     },
     {
-      "name": "TacoCat",
-      "tag": "#UYV8Q8CL0",
+      "name": "groovylord",
+      "tag": "#PR8YJJLLG",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "Aeon^Flux",
-      "tag": "#PJJJGYU",
-      "trophies1": 2600,
-      "trophies2": 1700,
+      "name": "TacoCat",
+      "tag": "#UYV8Q8CL0",
+      "trophies1": 0,
+      "trophies2": 0,
       "isNew": false
     },
     {
@@ -228,6 +228,13 @@
       "isNew": false
     },
     {
+      "name": "Jazzydonut42",
+      "tag": "#9J28VQQR",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": false
+    },
+    {
       "name": "UltimatePotato",
       "tag": "#VPP2922CJ",
       "trophies1": 0,
@@ -237,13 +244,6 @@
     {
       "name": "Lilboylee",
       "tag": "#YQCR2YVQU",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "Jazzydonut42",
-      "tag": "#9J28VQQR",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -277,17 +277,17 @@
       "isNew": false
     },
     {
-      "name": "Ares",
-      "tag": "#20GJ0Y9RL9",
-      "trophies1": 450,
-      "trophies2": 350,
-      "isNew": false
-    },
-    {
       "name": "\ud0a4\ucf54",
       "tag": "#UVQRLYV2V",
       "trophies1": 0,
       "trophies2": 0,
+      "isNew": false
+    },
+    {
+      "name": "Ares",
+      "tag": "#20GJ0Y9RL9",
+      "trophies1": 450,
+      "trophies2": 350,
       "isNew": false
     },
     {
@@ -298,15 +298,15 @@
       "isNew": false
     },
     {
-      "name": "Gav Daddy",
-      "tag": "#UPCC0J8R",
+      "name": "sofimochi",
+      "tag": "#CRJJJU2QJ",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "sofimochi",
-      "tag": "#CRJJJU2QJ",
+      "name": "Gav Daddy",
+      "tag": "#UPCC0J8R",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
