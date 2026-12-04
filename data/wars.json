@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:33:04Z",
+  "updated": "2026-12-04T20:22:47Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
@@ -25,15 +25,15 @@
       "isNew": false
     },
     {
-      "name": "TacoCat",
-      "tag": "#UYV8Q8CL0",
+      "name": "jm.s561",
+      "tag": "#UVYU90GGJ",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "jm.s561",
-      "tag": "#UVYU90GGJ",
+      "name": "TacoCat",
+      "tag": "#UYV8Q8CL0",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -81,15 +81,15 @@
       "isNew": false
     },
     {
-      "name": "rebel",
-      "tag": "#VGP9QCG09",
+      "name": "Wil",
+      "tag": "#C0RLJJGG",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "Wil",
-      "tag": "#C0RLJJGG",
+      "name": "rebel",
+      "tag": "#VGP9QCG09",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -277,17 +277,17 @@
       "isNew": false
     },
     {
-      "name": "\ud0a4\ucf54",
-      "tag": "#UVQRLYV2V",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
       "name": "Ares",
       "tag": "#20GJ0Y9RL9",
       "trophies1": 450,
       "trophies2": 350,
+      "isNew": false
+    },
+    {
+      "name": "\ud0a4\ucf54",
+      "tag": "#UVQRLYV2V",
+      "trophies1": 0,
+      "trophies2": 0,
       "isNew": false
     },
     {
