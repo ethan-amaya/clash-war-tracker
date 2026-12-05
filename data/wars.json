@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-05T06:17:45Z",
+  "updated": "2026-12-05T19:55:41Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
+    {
+      "name": "Aeon^Flux",
+      "tag": "#PJJJGYU",
+      "trophies1": 2600,
+      "trophies2": 1700,
+      "isNew": false
+    },
     {
       "name": "groovylord",
       "tag": "#PR8YJJLLG",
@@ -22,13 +29,6 @@
       "tag": "#U9VCY8LQR",
       "trophies1": 0,
       "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "Aeon^Flux",
-      "tag": "#PJJJGYU",
-      "trophies1": 2600,
-      "trophies2": 1700,
       "isNew": false
     },
     {
@@ -123,15 +123,15 @@
       "isNew": false
     },
     {
-      "name": "Reese81",
-      "tag": "#UUPVLLU",
+      "name": "heywoah69",
+      "tag": "#RYY2VQ9YJ",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "heywoah69",
-      "tag": "#RYY2VQ9YJ",
+      "name": "Reese81",
+      "tag": "#UUPVLLU",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
