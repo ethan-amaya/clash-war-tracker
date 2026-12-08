@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-08T01:22:39Z",
+  "updated": "2026-12-08T17:44:06Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
+    {
+      "name": "Unofficial.Jayy",
+      "tag": "#U9VCY8LQR",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": false
+    },
     {
       "name": "Aeon^Flux",
       "tag": "#PJJJGYU",
       "trophies1": 1800,
       "trophies2": 2600,
       "isNew": false
-    },
-    {
-      "name": "TacoCat",
-      "tag": "#UYV8Q8CL0",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": true
     },
     {
       "name": "groovylord",
@@ -25,11 +25,11 @@
       "isNew": false
     },
     {
-      "name": "Unofficial.Jayy",
-      "tag": "#U9VCY8LQR",
+      "name": "TacoCat",
+      "tag": "#UYV8Q8CL0",
       "trophies1": 0,
       "trophies2": 0,
-      "isNew": false
+      "isNew": true
     },
     {
       "name": "jm.s561",
@@ -81,15 +81,15 @@
       "isNew": false
     },
     {
-      "name": "Wil",
-      "tag": "#C0RLJJGG",
+      "name": "rebel",
+      "tag": "#VGP9QCG09",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "rebel",
-      "tag": "#VGP9QCG09",
+      "name": "Wil",
+      "tag": "#C0RLJJGG",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -144,17 +144,17 @@
       "isNew": false
     },
     {
-      "name": "Black_Mexican",
-      "tag": "#29YR90U0J",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
       "name": "eThAn",
       "tag": "#P289LP08Q",
       "trophies1": 800,
       "trophies2": 800,
+      "isNew": false
+    },
+    {
+      "name": "Black_Mexican",
+      "tag": "#29YR90U0J",
+      "trophies1": 0,
+      "trophies2": 0,
       "isNew": false
     },
     {
