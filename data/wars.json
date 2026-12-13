@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-12T21:39:04Z",
+  "updated": "2026-12-13T11:54:33Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
-    {
-      "name": "Aeon^Flux",
-      "tag": "#PJJJGYU",
-      "trophies1": 1800,
-      "trophies2": 2600,
-      "isNew": false
-    },
     {
       "name": "groovylord",
       "tag": "#PR8YJJLLG",
       "trophies1": 0,
       "trophies2": 0,
+      "isNew": false
+    },
+    {
+      "name": "Aeon^Flux",
+      "tag": "#PJJJGYU",
+      "trophies1": 1800,
+      "trophies2": 2600,
       "isNew": false
     },
     {
@@ -25,15 +25,15 @@
       "isNew": true
     },
     {
-      "name": "jm.s561",
-      "tag": "#UVYU90GGJ",
+      "name": "Unofficial.Jayy",
+      "tag": "#U9VCY8LQR",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "Unofficial.Jayy",
-      "tag": "#U9VCY8LQR",
+      "name": "jm.s561",
+      "tag": "#UVYU90GGJ",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -88,17 +88,17 @@
       "isNew": false
     },
     {
-      "name": "Wil",
-      "tag": "#C0RLJJGG",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
       "name": "Morlyn71",
       "tag": "#899GU20YC",
       "trophies1": 1600,
       "trophies2": 1400,
+      "isNew": false
+    },
+    {
+      "name": "Wil",
+      "tag": "#C0RLJJGG",
+      "trophies1": 0,
+      "trophies2": 0,
       "isNew": false
     },
     {
@@ -270,15 +270,15 @@
       "isNew": false
     },
     {
-      "name": "Porox",
-      "tag": "#VC0CY80PG",
+      "name": "\ud0a4\ucf54",
+      "tag": "#UVQRLYV2V",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "\ud0a4\ucf54",
-      "tag": "#UVQRLYV2V",
+      "name": "Porox",
+      "tag": "#VC0CY80PG",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
