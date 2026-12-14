@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-13T11:54:33Z",
+  "updated": "2026-12-14T03:21:50Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
+    {
+      "name": "TacoCat",
+      "tag": "#UYV8Q8CL0",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": true
+    },
     {
       "name": "groovylord",
       "tag": "#PR8YJJLLG",
@@ -16,13 +23,6 @@
       "trophies1": 1800,
       "trophies2": 2600,
       "isNew": false
-    },
-    {
-      "name": "TacoCat",
-      "tag": "#UYV8Q8CL0",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": true
     },
     {
       "name": "Unofficial.Jayy",
@@ -43,13 +43,6 @@
       "tag": "#PY0UL9VJJ",
       "trophies1": 0,
       "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "<c9> crusaders",
-      "tag": "#QVRCRP2JP",
-      "trophies1": 0,
-      "trophies2": 200,
       "isNew": false
     },
     {
@@ -88,17 +81,17 @@
       "isNew": false
     },
     {
-      "name": "Morlyn71",
-      "tag": "#899GU20YC",
-      "trophies1": 1600,
-      "trophies2": 1400,
-      "isNew": false
-    },
-    {
       "name": "Wil",
       "tag": "#C0RLJJGG",
       "trophies1": 0,
       "trophies2": 0,
+      "isNew": false
+    },
+    {
+      "name": "Morlyn71",
+      "tag": "#899GU20YC",
+      "trophies1": 1600,
+      "trophies2": 1400,
       "isNew": false
     },
     {
