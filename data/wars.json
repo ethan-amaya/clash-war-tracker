@@ -1,20 +1,27 @@
 {
-  "updated": "2026-12-17T12:27:52Z",
+  "updated": "2026-12-17T21:49:29Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
     {
-      "name": "groovylord",
-      "tag": "#PR8YJJLLG",
+      "name": "TacoCat",
+      "tag": "#UYV8Q8CL0",
       "trophies1": 0,
       "trophies2": 0,
-      "isNew": false
+      "isNew": true
     },
     {
       "name": "Aeon^Flux",
       "tag": "#PJJJGYU",
       "trophies1": 2400,
       "trophies2": 1800,
+      "isNew": false
+    },
+    {
+      "name": "groovylord",
+      "tag": "#PR8YJJLLG",
+      "trophies1": 0,
+      "trophies2": 0,
       "isNew": false
     },
     {
@@ -30,13 +37,6 @@
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
-    },
-    {
-      "name": "TacoCat",
-      "tag": "#UYV8Q8CL0",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": true
     },
     {
       "name": "ssjpapi",
@@ -95,17 +95,17 @@
       "isNew": false
     },
     {
-      "name": "michael",
-      "tag": "#UPYYQVCP0",
-      "trophies1": 1900,
-      "trophies2": 200,
-      "isNew": false
-    },
-    {
       "name": "SHlZDASAUCEGOD",
       "tag": "#PQ28CJPCG",
       "trophies1": 0,
       "trophies2": 0,
+      "isNew": false
+    },
+    {
+      "name": "michael",
+      "tag": "#UPYYQVCP0",
+      "trophies1": 1900,
+      "trophies2": 200,
       "isNew": false
     },
     {
@@ -246,13 +246,6 @@
       "tag": "#GPPRCYJLR",
       "trophies1": 0,
       "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "Ares",
-      "tag": "#20GJ0Y9RL9",
-      "trophies1": 350,
-      "trophies2": 450,
       "isNew": false
     },
     {
