@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:02:59Z",
+  "updated": "2026-12-18T21:38:28Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
@@ -8,13 +8,6 @@
       "tag": "#PJJJGYU",
       "trophies1": 2400,
       "trophies2": 1800,
-      "isNew": false
-    },
-    {
-      "name": "jm.s561",
-      "tag": "#UVYU90GGJ",
-      "trophies1": 0,
-      "trophies2": 0,
       "isNew": false
     },
     {
@@ -30,6 +23,13 @@
       "trophies1": 0,
       "trophies2": 0,
       "isNew": true
+    },
+    {
+      "name": "jm.s561",
+      "tag": "#UVYU90GGJ",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": false
     },
     {
       "name": "Unofficial.Jayy",
@@ -123,17 +123,17 @@
       "isNew": false
     },
     {
-      "name": "B\u00ears\u00eark",
-      "tag": "#VU8VRUGQ",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
       "name": "eThAn",
       "tag": "#P289LP08Q",
       "trophies1": 100,
       "trophies2": 800,
+      "isNew": false
+    },
+    {
+      "name": "B\u00ears\u00eark",
+      "tag": "#VU8VRUGQ",
+      "trophies1": 0,
+      "trophies2": 0,
       "isNew": false
     },
     {
