@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-17T21:49:29Z",
+  "updated": "2026-12-18T04:08:14Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
+    {
+      "name": "groovylord",
+      "tag": "#PR8YJJLLG",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": false
+    },
     {
       "name": "TacoCat",
       "tag": "#UYV8Q8CL0",
@@ -15,13 +22,6 @@
       "tag": "#PJJJGYU",
       "trophies1": 2400,
       "trophies2": 1800,
-      "isNew": false
-    },
-    {
-      "name": "groovylord",
-      "tag": "#PR8YJJLLG",
-      "trophies1": 0,
-      "trophies2": 0,
       "isNew": false
     },
     {
@@ -81,15 +81,15 @@
       "isNew": false
     },
     {
-      "name": "Wil",
-      "tag": "#C0RLJJGG",
+      "name": "rebel",
+      "tag": "#VGP9QCG09",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "rebel",
-      "tag": "#VGP9QCG09",
+      "name": "Wil",
+      "tag": "#C0RLJJGG",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
