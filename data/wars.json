@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-23T04:57:09Z",
+  "updated": "2026-12-23T13:10:56Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
+    {
+      "name": "Aeon^Flux",
+      "tag": "#PJJJGYU",
+      "trophies1": 2350,
+      "trophies2": 2400,
+      "isNew": false
+    },
     {
       "name": "Unofficial.Jayy",
       "tag": "#U9VCY8LQR",
@@ -15,13 +22,6 @@
       "tag": "#UYV8Q8CL0",
       "trophies1": 0,
       "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "Aeon^Flux",
-      "tag": "#PJJJGYU",
-      "trophies1": 2350,
-      "trophies2": 2400,
       "isNew": false
     },
     {
@@ -116,17 +116,17 @@
       "isNew": false
     },
     {
-      "name": "Reese81",
-      "tag": "#UUPVLLU",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
       "name": "eThAn",
       "tag": "#P289LP08Q",
       "trophies1": 0,
       "trophies2": 100,
+      "isNew": false
+    },
+    {
+      "name": "Reese81",
+      "tag": "#UUPVLLU",
+      "trophies1": 0,
+      "trophies2": 0,
       "isNew": false
     },
     {
@@ -263,15 +263,15 @@
       "isNew": false
     },
     {
-      "name": "\ud0a4\ucf54",
-      "tag": "#UVQRLYV2V",
+      "name": "sofimochi",
+      "tag": "#CRJJJU2QJ",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "sofimochi",
-      "tag": "#CRJJJU2QJ",
+      "name": "\ud0a4\ucf54",
+      "tag": "#UVQRLYV2V",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
