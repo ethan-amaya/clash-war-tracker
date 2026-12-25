@@ -1,25 +1,18 @@
 {
-  "updated": "2026-12-25T13:08:51Z",
+  "updated": "2026-12-25T22:30:14Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
     {
-      "name": "ssjpapi",
-      "tag": "#PY0UL9VJJ",
-      "trophies1": 0,
-      "trophies2": 0,
+      "name": "Aeon^Flux",
+      "tag": "#PJJJGYU",
+      "trophies1": 2350,
+      "trophies2": 2400,
       "isNew": false
     },
     {
       "name": "groovylord",
       "tag": "#PR8YJJLLG",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "TacoCat",
-      "tag": "#UYV8Q8CL0",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -32,10 +25,17 @@
       "isNew": false
     },
     {
-      "name": "Aeon^Flux",
-      "tag": "#PJJJGYU",
-      "trophies1": 2350,
-      "trophies2": 2400,
+      "name": "ssjpapi",
+      "tag": "#PY0UL9VJJ",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": false
+    },
+    {
+      "name": "TacoCat",
+      "tag": "#UYV8Q8CL0",
+      "trophies1": 0,
+      "trophies2": 0,
       "isNew": false
     },
     {
@@ -67,18 +67,18 @@
       "isNew": false
     },
     {
-      "name": "Chuy ;]",
-      "tag": "#LVLPGQ2LJ",
-      "trophies1": 1075,
-      "trophies2": 1200,
-      "isNew": false
-    },
-    {
       "name": "Honda Shirou",
       "tag": "#8YY0P0P2J",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": true
+    },
+    {
+      "name": "Chuy ;]",
+      "tag": "#LVLPGQ2LJ",
+      "trophies1": 1075,
+      "trophies2": 1200,
+      "isNew": false
     },
     {
       "name": "rebel",
