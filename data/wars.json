@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-26T04:47:14Z",
+  "updated": "2026-12-26T12:31:10Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
-    {
-      "name": "TacoCat",
-      "tag": "#UYV8Q8CL0",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
     {
       "name": "Aeon^Flux",
       "tag": "#PJJJGYU",
       "trophies1": 2350,
       "trophies2": 2400,
+      "isNew": false
+    },
+    {
+      "name": "TacoCat",
+      "tag": "#UYV8Q8CL0",
+      "trophies1": 0,
+      "trophies2": 0,
       "isNew": false
     },
     {
@@ -158,15 +158,15 @@
       "isNew": false
     },
     {
-      "name": "will-easy",
-      "tag": "#Q982YGYU",
+      "name": "Ya Mahdi (\u0639)",
+      "tag": "#JRU9U20RV",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "Ya Mahdi (\u0639)",
-      "tag": "#JRU9U20RV",
+      "name": "will-easy",
+      "tag": "#Q982YGYU",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
