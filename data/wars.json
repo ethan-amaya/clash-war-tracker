@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:44:01Z",
+  "updated": "2026-12-27T21:54:39Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
@@ -11,8 +11,8 @@
       "isNew": false
     },
     {
-      "name": "groovylord",
-      "tag": "#PR8YJJLLG",
+      "name": "TacoCat",
+      "tag": "#UYV8Q8CL0",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -25,8 +25,8 @@
       "isNew": false
     },
     {
-      "name": "TacoCat",
-      "tag": "#UYV8Q8CL0",
+      "name": "groovylord",
+      "tag": "#PR8YJJLLG",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
@@ -46,18 +46,18 @@
       "isNew": false
     },
     {
-      "name": "BananaKingv2",
-      "tag": "#2UYPJ29VV",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
       "name": "Honda Shirou",
       "tag": "#8YY0P0P2J",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": true
+    },
+    {
+      "name": "BananaKingv2",
+      "tag": "#2UYPJ29VV",
+      "trophies1": 0,
+      "trophies2": 0,
+      "isNew": false
     },
     {
       "name": "N\u00fckmon",
@@ -67,17 +67,17 @@
       "isNew": false
     },
     {
-      "name": "Kaiyol",
-      "tag": "#9YJLJ9UC",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
       "name": "Chuy ;]",
       "tag": "#LVLPGQ2LJ",
       "trophies1": 1075,
       "trophies2": 1200,
+      "isNew": false
+    },
+    {
+      "name": "Kaiyol",
+      "tag": "#9YJLJ9UC",
+      "trophies1": 0,
+      "trophies2": 0,
       "isNew": false
     },
     {
@@ -102,17 +102,17 @@
       "isNew": false
     },
     {
-      "name": "michael",
-      "tag": "#UPYYQVCP0",
-      "trophies1": 500,
-      "trophies2": 1900,
-      "isNew": false
-    },
-    {
       "name": "SHlZDASAUCEGOD",
       "tag": "#PQ28CJPCG",
       "trophies1": 0,
       "trophies2": 0,
+      "isNew": false
+    },
+    {
+      "name": "michael",
+      "tag": "#UPYYQVCP0",
+      "trophies1": 500,
+      "trophies2": 1900,
       "isNew": false
     },
     {
@@ -144,15 +144,15 @@
       "isNew": false
     },
     {
-      "name": "thee",
-      "tag": "#9UL8JCLUV",
+      "name": "Ya Mahdi (\u0639)",
+      "tag": "#JRU9U20RV",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
     },
     {
-      "name": "Ya Mahdi (\u0639)",
-      "tag": "#JRU9U20RV",
+      "name": "thee",
+      "tag": "#9UL8JCLUV",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
