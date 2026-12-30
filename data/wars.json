@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:43:58Z",
+  "updated": "2026-12-30T23:18:03Z",
   "season1": "Previous War",
   "season2": "War Before That",
   "members": [
@@ -8,6 +8,13 @@
       "tag": "#PJJJGYU",
       "trophies1": 2050,
       "trophies2": 2350,
+      "isNew": false
+    },
+    {
+      "name": "groovylord",
+      "tag": "#PR8YJJLLG",
+      "trophies1": 0,
+      "trophies2": 0,
       "isNew": false
     },
     {
@@ -20,13 +27,6 @@
     {
       "name": "jm.s561",
       "tag": "#UVYU90GGJ",
-      "trophies1": 0,
-      "trophies2": 0,
-      "isNew": false
-    },
-    {
-      "name": "groovylord",
-      "tag": "#PR8YJJLLG",
       "trophies1": 0,
       "trophies2": 0,
       "isNew": false
